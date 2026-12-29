@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 720" role="img" aria-labelledby="title desc">
+  <title id="title">澳門文化故事拼貼</title>
+  <desc id="desc">深藍背景下，龍形曲線、戲曲面具、涼茶碗與節慶燈籠交疊成三張文化卡。</desc>
+  <defs>
+    <filter id="shadow" x="-30%" y="-30%" width="170%" height="180%">
+      <feDropShadow dx="0" dy="22" stdDeviation="18" flood-color="#07152c" flood-opacity=".42"/>
+    </filter>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="1.8" fill="#f5ecd9" opacity=".15"/>
+    </pattern>
+    <style>
+      .drift1 { animation: d1 6s ease-in-out infinite; transform-origin:center; }
+      .drift2 { animation: d2 7.2s ease-in-out infinite; transform-origin:center; }
+      .drift3 { animation: d3 5.4s ease-in-out infinite; transform-origin:center; }
+      .glint { animation: blink 2.6s ease-in-out infinite; }
+      @keyframes d1 { 0%,100%{transform:translateY(0) rotate(-4deg)} 50%{transform:translateY(-12px) rotate(-1deg)} }
+      @keyframes d2 { 0%,100%{transform:translateY(0) rotate(5deg)} 50%{transform:translateY(10px) rotate(2deg)} }
+      @keyframes d3 { 0%,100%{transform:translateY(0) rotate(-1deg)} 50%{transform:translateY(-8px) rotate(2deg)} }
+      @keyframes blink { 0%,100%{opacity:.4} 50%{opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .drift1,.drift2,.drift3,.glint { animation:none; } }
+    </style>
+  </defs>
+
+  <circle cx="430" cy="348" r="270" fill="#1b4d89" opacity=".42"/>
+  <circle cx="430" cy="348" r="224" fill="none" stroke="#f5ecd9" stroke-opacity=".13" stroke-width="2" stroke-dasharray="5 13"/>
+  <path d="M74 103h612v530H74z" fill="url(#dots)" opacity=".62"/>
+
+  <g class="drift2" filter="url(#shadow)">
+    <g transform="translate(353 58) rotate(9 160 215)">
+      <rect width="292" height="426" rx="20" fill="#f3bd4b"/>
+      <rect x="14" y="14" width="264" height="398" rx="12" fill="none" stroke="#13213c" stroke-width="3" stroke-dasharray="4 9"/>
+      <path d="M41 350c58-72 124-111 207-118v134H41Z" fill="#df5a3f" opacity=".86"/>
+      <circle cx="146" cy="155" r="76" fill="#df5a3f"/>
+      <path d="M88 169c34-42 82-52 122-22-5 44-36 73-90 75-19-12-29-29-32-53Z" fill="#13213c"/>
+      <path d="M104 160c28-17 55-17 82-1-6 21-22 33-48 37-16-6-27-18-34-36Z" fill="#f5ecd9"/>
+      <circle cx="126" cy="159" r="7" fill="#13213c"/><circle cx="162" cy="159" r="7" fill="#13213c"/>
+      <path d="M122 186c13 8 27 8 41 0" fill="none" stroke="#df5a3f" stroke-width="5" stroke-linecap="round"/>
+      <path d="M82 115c31-36 77-51 119-36M74 128c8-18 18-32 34-45M201 77c18 6 32 16 44 31" fill="none" stroke="#13213c" stroke-width="7" stroke-linecap="round"/>
+      <text x="146" y="303" text-anchor="middle" font-family="serif" font-size="42" font-weight="700" fill="#13213c">聲與形</text>
+      <path d="M92 329h108" stroke="#13213c" stroke-width="3"/>
+      <text x="146" y="361" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="4" fill="#13213c">OPERA · DRAGON · STAGE</text>
+    </g>
+  </g>
+
+  <g class="drift1" filter="url(#shadow)">
+    <g transform="translate(52 232) rotate(-7 150 205)">
+      <rect width="306" height="405" rx="20" fill="#df5a3f"/>
+      <rect x="14" y="14" width="278" height="377" rx="12" fill="none" stroke="#f5ecd9" stroke-width="3" stroke-dasharray="4 9"/>
+      <circle cx="112" cy="144" r="69" fill="#f5ecd9"/>
+      <circle cx="112" cy="144" r="52" fill="#df5a3f"/>
+      <path d="M80 149c17-28 43-39 69-24M83 161c23 4 40 1 59-13M105 98c10 8 17 18 20 31M108 185c2-17 9-30 23-41" fill="none" stroke="#f5ecd9" stroke-width="7" stroke-linecap="round"/>
+      <path d="M191 102c37-7 62 8 78 43-26 10-49 7-70-6-13-10-16-23-8-37Z" fill="#f3bd4b"/>
+      <path d="M211 120c18-3 32-1 45 7M205 133c18-2 34 1 48 8" fill="none" stroke="#13213c" stroke-width="5" stroke-linecap="round"/>
+      <text x="154" y="292" text-anchor="middle" font-family="serif" font-size="45" font-weight="700" fill="#f5ecd9">一城百味</text>
+      <text x="154" y="330" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="700" letter-spacing="3" fill="#f3bd4b">HERBS · INCENSE · MEMORY</text>
+      <path d="M70 352h168" stroke="#f5ecd9" stroke-width="3"/>
+    </g>
+  </g>
+
+  <g class="drift3" filter="url(#shadow)">
+    <g transform="translate(275 352) rotate(2 185 165)">
+      <rect width="372" height="318" rx="22" fill="#f5ecd9"/>
+      <path d="M0 220h372v76a22 22 0 0 1-22 22H22a22 22 0 0 1-22-22Z" fill="#173a5e"/>
+      <circle cx="92" cy="126" r="64" fill="#1b4d89"/>
+      <path d="M45 127c31 9 61 4 91-19-17 43-45 67-86 65-11-13-12-29-5-46Z" fill="#f3bd4b"/>
+      <path d="M57 143c20-1 38-9 53-24M102 140c10 8 23 12 37 13" fill="none" stroke="#f5ecd9" stroke-width="6" stroke-linecap="round"/>
+      <path d="M62 168h63" stroke="#f5ecd9" stroke-width="6" stroke-linecap="round"/>
+      <g transform="translate(187 61)">
+        <rect x="25" y="0" width="82" height="24" rx="8" fill="#df5a3f"/>
+        <rect x="31" y="24" width="70" height="104" rx="18" fill="#df5a3f"/>
+        <path d="M43 37h46M43 102h46" stroke="#f3bd4b" stroke-width="5"/>
+        <text x="66" y="86" text-anchor="middle" font-family="serif" font-size="46" font-weight="700" fill="#f5ecd9">香</text>
+        <path d="M66 128v25M48 153h36" stroke="#f3bd4b" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <text x="184" y="257" text-anchor="middle" font-family="serif" font-size="38" font-weight="700" fill="#f5ecd9">把日常，傳下去</text>
+      <text x="184" y="288" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="700" letter-spacing="4" fill="#f3bd4b">PASS IT ON · TELL IT AGAIN</text>
+    </g>
+  </g>
+
+  <g class="glint" fill="#f5ecd9">
+    <path d="m121 89 5 14 14 5-14 5-5 14-5-14-14-5 14-5Z"/>
+    <path d="m648 275 4 11 11 4-11 4-4 11-4-11-11-4 11-4Z"/>
+    <circle cx="689" cy="164" r="5"/><circle cx="232" cy="71" r="4"/>
+  </g>
+</svg>
