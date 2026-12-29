@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="濠江故事盒：以互動文化卡、主題路線票和圖騰翻牌遊戲，重新發現澳門非物質文化遺產的故事。">
+  <meta name="theme-color" content="#13213c">
+  <meta property="og:title" content="濠江故事盒｜澳門文化拼圖">
+  <meta property="og:description" content="把澳門故事重新排列：翻開文化卡、印出探索路線，再用記憶把圖騰一雙一雙配回來。">
+  <meta property="og:type" content="website">
+  <title>濠江故事盒｜澳門文化拼圖</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要內容</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="濠江故事盒，返回頁首">
+        <span class="brand-seal" aria-hidden="true">澳</span>
+        <span class="brand-copy">
+          <strong>濠江故事盒</strong>
+          <small>MACAU HERITAGE ATLAS</small>
+        </span>
+      </a>
+
+      <button class="menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span class="sr-only">開啟選單</span>
+        <i></i><i></i>
+      </button>
+
+      <nav class="main-nav" id="main-nav" aria-label="主要導覽">
+        <a href="#collection"><b>01</b><span>文化收藏櫃</span></a>
+        <a href="#route"><b>02</b><span>路線印刷所</span></a>
+        <a href="#memory"><b>03</b><span>圖騰翻翻樂</span></a>
+        <a href="#about"><b>04</b><span>關於展覽</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-noise" aria-hidden="true"></div>
+      <div class="hero-layout">
+        <div class="hero-copy">
+          <div class="issue-line">
+            <span>文化科技專題</span>
+            <i></i>
+            <span>VOL. 01</span>
+          </div>
+          <h1 id="hero-title">把澳門故事<br><em>重新排列</em></h1>
+          <p>有些文化不在玻璃展櫃裡，而是在一條街的鼓聲、一碗涼茶的氣味，以及長輩說話的聲調之中。翻開卡牌，重組你的城市記憶。</p>
+          <div class="hero-actions">
+            <a class="btn btn-sun" href="#collection">翻開第一張卡 <span>→</span></a>
+            <a class="btn btn-line" href="#memory">直接開始配對</a>
+          </div>
+          <div class="hero-index" aria-label="網站內容">
+            <div><b>06</b><span>文化故事卡</span></div>
+            <div><b>03</b><span>主題探索路線</span></div>
+            <div><b>12</b><span>圖騰記憶牌</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art" aria-label="澳門文化故事卡拼貼插畫">
+          <img src="assets/hero-collage.svg" width="760" height="720" alt="以龍、戲曲面具、涼茶碗和手作香牌組成的原創拼貼插畫。">
+          <div class="art-caption">虛構視覺拼貼，靈感來自澳門日常文化景象</div>
+        </div>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>非物質</span><span>文化記憶</span><b>澳門</b></div>
+    </section>
+
+    <div class="word-ribbon" aria-hidden="true">
+      <div class="ribbon-track">
+        <span>舞醉龍</span><i>✦</i><span>粵劇</span><i>✦</i><span>涼茶</span><i>✦</i><span>土生土語話劇</span><i>✦</i><span>神香製作</span><i>✦</i><span>哪吒信俗</span><i>✦</i>
+        <span>舞醉龍</span><i>✦</i><span>粵劇</span><i>✦</i><span>涼茶</span><i>✦</i><span>土生土語話劇</span><i>✦</i><span>神香製作</span><i>✦</i><span>哪吒信俗</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section collection-section" id="collection" aria-labelledby="collection-title">
+      <div class="section-head reveal">
+        <p class="section-no"><b>01</b> 文化收藏櫃</p>
+        <div class="section-title-row">
+          <h2 id="collection-title">六張卡，<br>六種看澳門的方法</h2>
+          <p>按下分類或翻開卡牌。你亦可把有興趣的故事放入收藏，稍後重新回味；收藏只保存在這部裝置。</p>
+        </div>
+      </div>
+
+      <div class="collection-toolbar reveal">
+        <div class="filter-group" id="collection-filters" role="group" aria-label="文化卡分類">
+          <button class="filter-btn is-active" type="button" data-filter="all">全部 <small>6</small></button>
+          <button class="filter-btn" type="button" data-filter="performance">表演與語言</button>
+          <button class="filter-btn" type="button" data-filter="craft">味道與手藝</button>
+          <button class="filter-btn" type="button" data-filter="festival">節慶與信俗</button>
+        </div>
+        <button class="favorite-filter" id="favorite-filter" type="button" aria-pressed="false">
+          <span aria-hidden="true">♥</span> 只看收藏 <b id="favorite-count">0</b>
+        </button>
+      </div>
+
+      <div class="card-grid" id="card-grid" aria-live="polite"></div>
+      <noscript><p class="noscript-note">此互動收藏櫃需要啟用 JavaScript。</p></noscript>
+    </section>
+
+    <section class="route-section" id="route" aria-labelledby="route-title">
+      <div class="route-layout">
+        <div class="route-copy reveal">
+          <p class="section-no light"><b>02</b> 路線印刷所</p>
+          <h2 id="route-title">選幾個關鍵詞，<br>印出一張<span>文化路線票</span></h2>
+          <p>這不是官方旅遊指南，而是一台把好奇心重新排序的靈感機器。選擇時間、興趣和節奏，看看哪六個文化故事值得你先翻開。</p>
+          <div class="route-helper">
+            <span>半日票</span>
+            <strong>3 個探索站</strong>
+            <small>適合第一次接觸文化故事</small>
+          </div>
+        </div>
+
+        <div class="ticket-machine reveal">
+          <form id="route-form">
+            <fieldset>
+              <legend><span>STEP 1</span> 有多少時間？</legend>
+              <div class="choice-row">
+                <label class="choice-pill"><input type="radio" name="duration" value="half" checked><span>半日 · 3 站</span></label>
+                <label class="choice-pill"><input type="radio" name="duration" value="full"><span>全日 · 4 站</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend><span>STEP 2</span> 今天想看甚麼？<small>可選一至兩項</small></legend>
+              <div class="interest-grid">
+                <label class="interest-chip"><input type="checkbox" name="interest" value="sound"><span>🥁 聲音與表演</span></label>
+                <label class="interest-chip"><input type="checkbox" name="interest" value="craft"><span>🪔 雙手與手藝</span></label>
+                <label class="interest-chip"><input type="checkbox" name="interest" value="taste"><span>🍵 氣味與味道</span></label>
+                <label class="interest-chip"><input type="checkbox" name="interest" value="belief"><span>🏮 節慶與守護</span></label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend><span>STEP 3</span> 用甚麼節奏出發？</legend>
+              <div class="choice-row three">
+                <label class="choice-pill"><input type="radio" name="pace" value="slow" checked><span>慢遊</span></label>
+                <label class="choice-pill"><input type="radio" name="pace" value="family"><span>親子</span></label>
+                <label class="choice-pill"><input type="radio" name="pace" value="deep"><span>深度</span></label>
+              </div>
+            </fieldset>
+            <div class="machine-actions">
+              <button class="print-button" type="submit"><span>印出我的路線票</span><b>PRINT ↗</b></button>
+              <button class="reset-link" id="reset-route" type="button">重新設定</button>
+            </div>
+          </form>
+
+          <div class="route-ticket" id="route-ticket" aria-live="polite">
+            <div class="ticket-main">
+              <div class="ticket-head"><span>濠江故事盒 · 探索票</span><b id="ticket-id">MAC-001</b></div>
+              <p class="ticket-overline">你的文化路線</p>
+              <h3 id="ticket-title">等待蓋印</h3>
+              <div class="ticket-stops" id="ticket-stops">
+                <p>選好左邊的條件，再按「印出我的路線票」。</p>
+              </div>
+              <div class="ticket-meta"><span id="ticket-time">約 2.5 小時</span><span id="ticket-mood">慢遊模式</span><span>教育靈感版</span></div>
+            </div>
+            <div class="ticket-stub">
+              <span>ADMIT ONE</span>
+              <b>文</b>
+              <small>沿票面向下，把故事一格一格翻開。</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section memory-section" id="memory" aria-labelledby="memory-title">
+      <div class="memory-heading reveal">
+        <p class="section-no"><b>03</b> 圖騰翻翻樂</p>
+        <h2 id="memory-title">把散落的文化圖騰，一雙一雙配回來</h2>
+        <p>每次翻開兩張牌。找到相同圖騰便可保留，全部六對配對成功即完成。</p>
+      </div>
+
+      <div class="game-console reveal">
+        <aside class="game-sidebar">
+          <div class="score-box">
+            <span>已找到</span>
+            <strong><b id="pairs-found">0</b> / 6 對</strong>
+          </div>
+          <div class="stat-pair">
+            <div><span>步數</span><b id="move-count">0</b></div>
+            <div><span>時間</span><b id="timer">00:00</b></div>
+          </div>
+          <div class="best-score"><span>你的最佳紀錄</span><b id="best-score">尚未完成</b></div>
+          <button class="shuffle-button" id="shuffle-game" type="button"><span>重新洗牌</span><b>↻</b></button>
+          <p>提示：先記住每個圖騰的位置，再計劃下一輪翻牌。</p>
+        </aside>
+
+        <div class="board-wrap">
+          <div class="memory-board" id="memory-board" aria-label="文化圖騰記憶遊戲"></div>
+          <div class="game-message" id="game-message" aria-live="polite">翻開兩張牌，開始你的文化記憶挑戰。</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-grid">
+        <div class="about-title reveal">
+          <p class="section-no light"><b>04</b> 關於展覽</p>
+          <h2 id="about-title">文化不是答案，<br>是一條仍有人走着的故事線。</h2>
+        </div>
+        <div class="about-copy reveal">
+          <p>《濠江故事盒》是一個為中學生設計的互動文化網站。它不嘗試把非物質文化遺產變成背誦清單，而是用卡牌、路線和遊戲，邀請使用者先產生好奇，再自行查閱官方資料、走進社區和聆聽傳承人的故事。</p>
+          <div class="about-notes">
+            <div><span>資料邊界</span><p>卡牌文字是入門級整理，並非官方名錄全文；文化名稱、分類和活動日期可能隨研究及政策更新。</p></div>
+            <div><span>設計立場</span><p>不使用歷史人物照片或官方標誌，所有畫面均為原創插畫與排版，避免把文化呈現成靜止的標本。</p></div>
+          </div>
+        </div>
+      </div>
+      <div class="closing-line reveal"><span>翻開</span><i>→</i><span>連結</span><i>→</i><span>再講一次</span></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-brand"><span>澳</span><p><strong>濠江故事盒</strong><small>把城市記憶重新排列的互動網頁</small></p></div>
+      <a href="#top">回到頂端 ↑</a>
+    </div>
+    <div class="footer-bottom">
+      <p>學校考試專題作品 · 內容為文化入門與創作演示，並不代表任何官方文化機構。</p>
+      <p>© <span id="year">2027</span> 濠江故事盒</p>
+    </div>
+  </footer>
+
+  <div class="card-modal" id="card-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <article class="modal-panel" role="document">
+      <button class="modal-close" id="modal-close" type="button" aria-label="關閉故事卡">×</button>
+      <div class="modal-art" id="modal-art" aria-hidden="true"></div>
+      <div class="modal-content">
+        <p class="modal-number" id="modal-number">CARD 01</p>
+        <p class="modal-tags" id="modal-tags"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-lead" id="modal-lead"></p>
+        <div class="modal-story" id="modal-story"></div>
+        <div class="modal-observation"><span>帶着這個角度看</span><p id="modal-observation"></p></div>
+        <button class="modal-favorite" id="modal-favorite" type="button"><span>♥</span><b>加入收藏</b></button>
+      </div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
